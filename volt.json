@@ -1,0 +1,12 @@
+{
+  "V9RELEASE": {
+    "Active": true,
+    "RewardType": "Robux",
+    "RewardValue": 1000
+  },
+  "500visits": {
+    "Active": true,
+    "RewardType": "Robux",
+    "RewardValue": 50000000
+  }
+}
