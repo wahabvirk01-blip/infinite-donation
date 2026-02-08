@@ -1,12 +1,13 @@
 {
   "V9RELEASE": {
     "Active": true,
-    "RewardType": "Robux",
+    "RewardType": "GiftBuxs",
     "RewardValue": 1000
   },
   "500visits": {
     "Active": true,
-    "RewardType": "Robux",
+    "RewardType": "GiftBuxs",
     "RewardValue": 50000000
   }
 }
+
